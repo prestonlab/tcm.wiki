@@ -1,6 +1,6 @@
-There are a number of different function/script types, which have different versions for fitting different experiments, using different model variants, etc.
-
 In the CFR code, and for some other projects, model type strings specify different model variants. The name, along with the various scripts described below, completely specifies what is involved with a given variant. For example, the range of allowable parameters, which parameters are fixed, and different features that are not encoded by parameters (for example, is context distributed or local?).
+
+The main code for analysis of catFR data is (I think) in: rhino.psych.upenn.edu/home/svn/CMR_sims/branches/distrib_context/fr/CFR
 
 Model definition:
 

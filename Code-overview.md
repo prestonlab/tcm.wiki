@@ -8,7 +8,7 @@ Model definition:
 * `get_model_features.m` - given a model type, return model "features" (AKA options) that code things that are qualitative rather than quantitative.
 * `complete_param_catFR.m` - given minimal parameters, completes things like default parameters and derived parameters, to return a struct that is ready for running a simulation.
 
-Running searches/simulations:
+Running parameter searches:
 
 * `ga_opt_catFR.m` - option sets for running different genetic algorithm searches. Used for different phases of searches, like initial, broad searches and later, more exhaustive searchers.
 * `run_ga_catFR.m` - runs a parameter search for one model type, based on a given experiment (which defines both a paradigm and a set of summary statistics).
@@ -16,3 +16,8 @@ Running searches/simulations:
 * `stats_catFR.m` - defines a large set of summary statistics that are specific to catFR.
 * `eval_catFR.m` - given a parameter vector (generally produced by a search algorithm), create complete parameters, run a simulation, calculate summary statistics, and evaluate overall fitness.
 * `run_catFR.m` - given complete parameters and data or a path to a MAT-file, run a simulation and return a data struct of simulated data.
+
+Running simulations using best-fitting parameters:
+
+* `run_catFR_best_params.m` - given a file with search results, run simulations of a model in a given experiment. Can either just generate simulated data, or also calculate summary statistics and fitness. May also manually change individual parameters from the best-fitting ones, in order to explore different options and parameters.
+* `submit_best_catFR.m` - control panel function for running simulations based on fitted models.

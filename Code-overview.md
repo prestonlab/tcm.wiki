@@ -2,7 +2,7 @@ In the CFR code, and for some other projects, model type strings specify differe
 
 The main code for analysis of catFR data is (I think) in: rhino.psych.upenn.edu/home/svn/CMR_sims/branches/distrib_context/fr/CFR
 
-That's the only branch with local, uncommitted changes in my home directory on ACCRE. The branches seem similar in any case.
+That's the only branch with local, uncommitted changes in my home directory on ACCRE. It also has subdirectories that aren't in other branches.
 
 Model definition:
 

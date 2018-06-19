@@ -10,11 +10,9 @@ Model definition:
 
 Running searches/simulations:
 
+* `ga_opt_catFR.m` - option sets for running different genetic algorithm searches. Used for different phases of searches, like initial, broad searches and later, more exhaustive searchers.
 * `run_ga_catFR.m` - runs a parameter search for one model type, based on a given experiment (which defines both a paradigm and a set of summary statistics).
 * `get_analyses_catFR.m` - high-level function that defines summary statistics to run on some experiment to evaluate the fit of a model.
 * `stats_catFR.m` - defines a large set of summary statistics that are specific to catFR.
 * `eval_catFR.m` - given a parameter vector (generally produced by a search algorithm), create complete parameters, run a simulation, calculate summary statistics, and evaluate overall fitness.
 * `run_catFR.m` - given complete parameters and data or a path to a MAT-file, run a simulation and return a data struct of simulated data.
-
-
-* `ga_opt_*.m` - option sets for running different genetic algorithm searches. Used for different phases of searches, like initial, broad searches and later, more exhaustive searchers. Most searches use either ga (genetic algorithm) or de (differential evolution).

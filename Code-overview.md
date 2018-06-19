@@ -4,6 +4,7 @@ In the CFR code, and for some other projects, model type strings specify differe
 
 Model definition:
 
+* `ga_param_catFR.m` - specifies parameter ranges to search over. This is the best place to look for notes on specific model types, in addition to `get_model_features.m`.
 * `get_model_features.m` - given a model type, return model "features" (AKA options) that code things that are qualitative rather than quantitative.
 * `complete_param_catFR.m` - given minimal parameters, completes things like default parameters and derived parameters, to return a struct that is ready for running a simulation.
 
@@ -17,4 +18,3 @@ Running searches/simulations:
 
 
 * `ga_opt_*.m` - option sets for running different genetic algorithm searches. Used for different phases of searches, like initial, broad searches and later, more exhaustive searchers. Most searches use either ga (genetic algorithm) or de (differential evolution).
-* `ga_param_*.m` - specifies parameter ranges to search over.

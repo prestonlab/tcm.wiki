@@ -2,8 +2,19 @@ There are a number of different function/script types, which have different vers
 
 In the CFR code, and for some other projects, model type strings specify different model variants. The name, along with the various scripts described below, completely specifies what is involved with a given variant. For example, the range of allowable parameters, which parameters are fixed, and different features that are not encoded by parameters (for example, is context distributed or local?).
 
+Model definition:
+
 * `get_model_features.m` - given a model type, return model "features" (AKA options) that code things that are qualitative rather than quantitative.
 * `complete_param_catFR.m` - given minimal parameters, completes things like default parameters and derived parameters, to return a struct that is ready for running a simulation.
+
+Running searches/simulations:
+
+* `run_ga_catFR.m` - runs a parameter search for one model type, based on a given experiment (which defines both a paradigm and a set of summary statistics).
+* `get_analyses_catFR.m` - high-level function that defines summary statistics to run on some experiment to evaluate the fit of a model.
+* `stats_catFR.m` - defines a large set of summary statistics that are specific to catFR.
+* `eval_catFR.m` - given a parameter vector (generally produced by a search algorithm), create complete parameters, run a simulation, calculate summary statistics, and evaluate overall fitness.
+* `run_catFR.m` - given complete parameters and data or a path to a MAT-file, run a simulation and return a data struct of simulated data.
+
 
 * `ga_opt_*.m` - option sets for running different genetic algorithm searches. Used for different phases of searches, like initial, broad searches and later, more exhaustive searchers. Most searches use either ga (genetic algorithm) or de (differential evolution).
 * `ga_param_*.m` - specifies parameter ranges to search over.

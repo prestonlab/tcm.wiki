@@ -2,6 +2,8 @@ In the CFR code, and for some other projects, model type strings specify differe
 
 The main code for analysis of catFR data is (I think) in: rhino.psych.upenn.edu/home/svn/CMR_sims/branches/distrib_context/fr/CFR
 
+That's the only branch with local, uncommitted changes in my home directory on ACCRE. The branches seem similar in any case.
+
 Model definition:
 
 * `ga_param_catFR.m` - specifies parameter ranges to search over. This is the best place to look for notes on specific model types, in addition to `get_model_features.m`.

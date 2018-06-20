@@ -9,6 +9,7 @@ Model definition:
 * `ga_param_catFR.m` - specifies parameter ranges to search over. This is the best place to look for notes on specific model types, in addition to `get_model_features.m`.
 * `get_model_features.m` - given a model type, return model "features" (AKA options) that code things that are qualitative rather than quantitative.
 * `complete_param_catFR.m` - given minimal parameters, completes things like default parameters and derived parameters, to return a struct that is ready for running a simulation.
+* `run_catFR_dist.m` - given a complete parameter struct and a data struct, run a full analysis of a free recall experiment using CMR with distributed context representations.
 
 Running parameter searches:
 

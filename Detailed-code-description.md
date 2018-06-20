@@ -1,4 +1,4 @@
-# Code overview
+# Code information
 
 ## Organization
 * `fit` - specifies settings for a parameter search, including an

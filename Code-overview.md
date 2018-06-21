@@ -4,6 +4,14 @@ The main code for analysis of catFR data is (I think) in: rhino.psych.upenn.edu/
 
 That's the only branch with local, uncommitted changes in my home directory on ACCRE. It also has subdirectories that aren't in other branches.
 
+A simulation is defined by a number of things, stored in different locations. To run a new simulation, you may need to edit some of these files:
+
+* `ga_param_catFR.m` (model_type) - defines parameter ranges to search.
+* `fixed_param_cfr.m` (model_type) - defines additional parameters that are fixed (often based on a previous search). Individual subject searches are defined by manually entering group-level best-fitting parameters here, and setting ranges in `ga_param_catfr.m.`.
+* `get_model_features.m` (model_type) - defines qualitative parameters.
+* `get_fsim_catFR.m` (model_type, experiment) - defines the simulation code to run.
+* `get_analyses_catFR.m` (experiment) - defines analyses to run on actual or simulated data.
+
 Model definition:
 
 * `ga_param_catFR.m` - specifies parameter ranges to search over. This is the best place to look for notes on specific model types, in addition to `get_model_features.m`.

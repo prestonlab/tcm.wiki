@@ -1,12 +1,11 @@
 # Steps to analyze an experiment
 These instructions are based on notes.md from svn+ssh://mortonne@rhino.psych.upenn.edu/home/svn/matlab/CMR_sims/branches/sem_likelihood_revisions/fr/TFRLTP. They are modified for analysis of CFR data.
-* prepare data (strip out repeats and intrusions, clip the recall
-  matrices for efficiency)
-* prepare semantic matrices for that wordpool
-* run parameter searches for each model to test, for each individual
-  subject (`submit_searches_tfrltp.m`)
-* combine searches across replications to get the best parameters and
-  corresponding fitness values (`load_rep_de_tfrltp.m`)
+* `prep_data_cfrl.m` - prepare data. Get data subset to fit, strip out repeats and intrusions, clip the recall
+  matrices for efficiency. Also, prepare semantic matrices for simulations.
+* `submit_searches_cfrl.m`* - run parameter searches for each model to test, for each individual
+  subject
+* `load_rep_de_cfrl.m`* combine searches across replications to get the best parameters and
+  corresponding fitness values
 * run checks on the search to make sure it converged and the
   parameters look sensible (`explore_search_rep.m`,
   `explore_search_param.m`)

@@ -1,0 +1,33 @@
+# Steps to analyze an experiment
+* prepare data (strip out repeats and intrusions, clip the recall
+  matrices for efficiency)
+* prepare semantic matrices for that wordpool
+* run parameter searches for each model to test, for each individual
+  subject (`submit_searches_tfrltp.m`)
+* combine searches across replications to get the best parameters and
+  corresponding fitness values (`load_rep_de_tfrltp.m`)
+* run checks on the search to make sure it converged and the
+  parameters look sensible (`explore_search_rep.m`,
+  `explore_search_param.m`)
+* propagate parameters from simpler models to nested models to ensure
+  that more complex models always have as good or better fitness
+  (`fix_complex_search.m`)
+* check consistency between the c++ and matlab code
+  (`check_fit_consistency.m`)
+* for each model and subject, run generative simulations to create
+  synthetic data (`submit_tfrltp_indiv_best_params.m`)
+* create semantic CRP bins based on the actual data, and save to the
+  standard file for each semantic model and experiment
+  (`run_sem_crp_bins.m`)
+* create semantic CRPs for data and each model (`sem_stats_tfrltp.m`)
+* calculate shifted distance factor for data and each model
+  (`sem_shift_tfrltp.m`, `sem_pres_shift_tfrltp.m`)
+* sync the model parameters and analysis results to Monolith
+  (`sync_tcm.sh.m`)
+* create table with parameters and stats (`model_comp_table_tfrltp.m`)
+* update summary table with wAIC (manual; can use website to generate
+  latex table)
+* create non-semantic summary stat plots
+  (`summary_stat_plots_tfrltp.m`)
+* create semantic CRP plots (`sem_plots_tfrltp.m`)
+* create shifted distance factor plots (`sem_shift_plots_tfrltp.m`)

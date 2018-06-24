@@ -26,6 +26,8 @@ These instructions are based on notes.md from svn+ssh://mortonne@rhino.psych.upe
   (`fix_complex_search.m`)
 * check consistency between the c++ and matlab code
   (`check_fit_consistency.m`)
+
+## Generate and analyze simulated data
 * for each model and subject, run generative simulations to create
   synthetic data (`submit_tfrltp_indiv_best_params.m`)
 * create semantic CRP bins based on the actual data, and save to the

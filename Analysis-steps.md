@@ -1,4 +1,5 @@
 # Steps to analyze an experiment
+These instructions are based on notes.md from svn+ssh://mortonne@rhino.psych.upenn.edu/home/svn/matlab/CMR_sims/branches/sem_likelihood_revisions/fr/TFRLTP. They are modified for analysis of CFR data.
 * prepare data (strip out repeats and intrusions, clip the recall
   matrices for efficiency)
 * prepare semantic matrices for that wordpool

@@ -1,7 +1,19 @@
 # Steps to analyze an experiment
 These instructions are based on notes.md from svn+ssh://mortonne@rhino.psych.upenn.edu/home/svn/matlab/CMR_sims/branches/sem_likelihood_revisions/fr/TFRLTP. They are modified for analysis of CFR data.
+
+## Prepare data for analysis
 * prepare data. Get data subset to fit, strip out repeats and intrusions, clip the recall
   matrices for efficiency. Also, prepare semantic matrices for simulations. (`prep_data_cfrl.m`)
+* arrange data information in standard format. (`get_exp_info_cfrl.m`)
+
+## Prepare model settings
+* define model variants. (`model_features_cfrl.m`)
+
+## Define parameter searches
+* define parameter ranges for searches. (`search_param_cfrl.m`)
+* set options for the parameter search. (`search_opt_cfrl.m`)
+
+## Run replicated, individual searches
 * run parameter searches for each model to test, for each individual
   subject (`submit_searches_cfrl.m`*)
 * combine searches across replications to get the best parameters and

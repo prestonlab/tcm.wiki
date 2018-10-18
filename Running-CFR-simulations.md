@@ -8,8 +8,14 @@ For example, to run a quick parameter search for all subjects:
 res = indiv_search_cfrl('cdcfr2', 'full_wikiw2v', 'search_type', 'de_fast', 'n_workers', 6);
 ```
 
-This gives a basic output of results. It's useful to "unpack" these results to collect all the information needed to run a simulation.
+This gives a basic output of results. Next, save the results in standard format, under the "res_dir" (results directory) specified in get_exp_info_cfrl.m.
 
 ```matlab
 [res_file, stats] = save_search_cfrl(res, 'cdcfr2', 'full_wikiw2v');
+```
+
+To generate some simulated data, based on the latest search results file for a given experiment and fit:
+
+```matlab
+data = run_indiv_best_params_cfrl('cdcfr2', 'full_wikiw2v');
 ```

@@ -1,3 +1,21 @@
+# Fit data structures
+
+Fitting a dataset involves a number of different parts that must be defined:
+
+* `experiment` - a dataset to be fitted. Generally includes a standard free recall data struct compatible with EMBAM. May also include a model of the semantic similarity of the presented items. See `get_exp_info_cfrl.m`.
+* `model_type` - the name of a model variant to run. This sets switches that are different from continuous model parameters; for example, is context localist or distributed? It also defines the range of parameters to consider. See `model_features_cfrl.m` and `search_param_cfrl.m`.
+* `fit` - points to a model type and determines where search data will be saved. There are various constraints on how the model type string is constructed so it will be parsed correctly. Fit can be whatever is easiest to remember; for example, after testing out possible features in a model, can define a fit called "full" that unpacks to a complex model type string like `tcm_dc_loc_cat_wikiw2v`.
+
+Related data structures help organize the data referred to by the identifiers above:
+
+* `info` - information about a fit for a specific experiment.
+* `files` - files related to an experiment, including data structs and semantic similarity.
+* `param_info` - vector struct that specifies the range to search for each free parameter.
+* `fixed` - struct with a field for each parameter that is fixed during a search.
+* `opt` - options for a given model. This is used to define qualitatively different models.
+* `data` - standard EMBAM data struct. Data to fit should be in this format, and simulated data will be returned in a similar format.
+* `simdef` - simulation definition. This packages all the information needed to run a search.
+
 # Steps to analyze an experiment
 These instructions are based on notes.md from svn+ssh://mortonne@rhino.psych.upenn.edu/home/svn/matlab/CMR_sims/branches/sem_likelihood_revisions/fr/TFRLTP. They are modified for analysis of CFR data.
 

@@ -2,7 +2,7 @@
 
 Fitting a dataset involves a number of different parts that must be defined:
 
-* `experiment` - a dataset to be fitted. Generally includes a standard free recall data struct compatible with EMBAM. May also include a model of the semantic similarity of the presented items. See `get_exp_info_cfrl.m`.
+* `experiment` - a dataset to be fitted. Generally includes a standard free recall data struct compatible with EMBAM. May also include a model of the semantic similarity of the presented items. If fitting multiple conditions from a study independently, then that would require defining multiple "experiments" pointing to different subsets of the data. See `get_exp_info_cfrl.m`.
 * `model_type` - the name of a model variant to run. This sets switches that are different from continuous model parameters; for example, is context localist or distributed? It also defines the range of parameters to consider. See `model_features_cfrl.m` and `search_param_cfrl.m`.
 * `fit` - points to a model type and determines where search data will be saved. There are various constraints on how the model type string is constructed so it will be parsed correctly. Fit can be whatever is easiest to remember; for example, after testing out possible features in a model, can define a fit called "full" that unpacks to a complex model type string like `tcm_dc_loc_cat_wikiw2v`.
 

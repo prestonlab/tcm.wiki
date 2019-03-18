@@ -13,6 +13,16 @@ These instructions are based on notes.md from svn+ssh://mortonne@rhino.psych.upe
 * define parameter ranges for searches. (`search_param_cfrl.m`)
 * set options for the parameter search. (`search_opt_cfrl.m`)
 
+## Simulation definitions
+
+Simulation definition structs (referred to as `simdef`) collect various pieces of information needed to run a model fit, including experiment data to fit, a model type to run, and parameters to search over. After adding to the above files, call `sim_def_cfrl.m` to get a summary of the fit that will be run if you call `indiv_search_cfrl.m`. For example:
+
+```matlab
+simdef = sim_def_cfrl('cdcfr2', 'local_cat_wikiw2v');
+```
+
+This will return the settings used to run a fit of the "full" model with localist, category, and semantic units to the data from cdcfr2.
+
 ## Run replicated, individual searches
 * run parameter searches for each model to test, for each individual
   subject (`submit_searches_cfrl.m`*)
